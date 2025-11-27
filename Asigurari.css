@@ -1,0 +1,159 @@
+.asigurare-wrapper {
+  width: 95%;
+  max-width: 1200px;
+  margin: 30px auto;
+  text-align: center;
+}
+
+/* TITLU */
+.asigurare-title {
+  font-size: 45px;
+  font-weight: 900;
+  margin-bottom: 10px;
+  color: #d00000;
+}
+
+/* TEXT */
+.asigurare-text,
+.asigurare-text2 {
+  font-size: 22px;
+  line-height: 1.5;
+  color: #b20101;
+  margin-bottom: 8px;
+}
+
+/* BOX TIPURI */
+.asigurare-types-box {
+  margin-top: 25px;
+  padding: 20px;
+  background: #fff4f4;
+  border: 2px solid #f1f1f1;
+  border-radius: 12px;
+}
+
+.asigurare-types-box h2 {
+  color: #222;
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+/* GRID TIPURI */
+.asigurari-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.asig-item img {
+ width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.asig-item img:hover {
+  transform: scale(1.15);
+}
+
+.asig-item p {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* FORMULAR */
+.asigurare-form-box {
+  margin-top: 40px;
+  padding: 25px;
+  background: #fff4f4;
+  border: 2px solid #f1f1f1;
+  border-radius: 12px;
+}
+
+.asigurare-form-box h2 {
+  font-size: 30px;
+  margin-bottom: 15px;
+  color: #b20101;
+}
+
+.asigurare-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 450px;
+  margin: 0 auto;
+}
+
+.asigurare-form input,
+.asigurare-form select {
+  padding: 14px;
+  font-size: 18px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.asigurare-form button {
+  padding: 14px;
+  font-size: 20px;
+  background: #e00000;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.asigurare-form button:hover {
+  background: #b30000;
+}
+
+.status-message {
+  margin-top: 12px;
+  font-size: 20px;
+  color: green;
+}
+.asigurare-form {
+  margin-top: 30px;
+  padding: 20px;
+  background: #fff4f4;
+  border: 2px solid #ffb0b0;
+  border-radius: 12px;
+}
+
+.asigurare-form h2 {
+  text-align: center;
+  font-size: 26px;
+  color: #b20101;
+  margin-bottom: 15px;
+  font-weight: 800;
+}
+
+.asigurare-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.asigurare-form input,
+.asigurare-form select {
+  padding: 12px;
+  font-size: 18px;
+  border: 2px solid #ffb0b0;
+  border-radius: 8px;
+  outline: none;
+}
+
+.asigurare-submit {
+  background: #b20101;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.asigurare-submit:hover {
+  background: #ff3b3b;
+}

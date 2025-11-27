@@ -1,0 +1,100 @@
+/* --- LAYOUT GENERAL --- */
+.AutoComanda-wrapper {
+  display: flex;
+  justify-content: center;
+  margin: 20px auto;
+  width: 95%;
+  max-width: 1300px;
+}
+
+/* --- CONTAINER --- */
+.AutoComanda-container {
+  flex: 1;
+  padding: 20px;
+  background-color: #f9fafc;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* --- TITLU --- */
+.AutoComanda-title {
+  font-size: 42px;
+  text-align: center;
+  font-weight: 900;
+  color: #e41d1d;
+  margin-bottom: 10px;
+}
+
+/* --- TEXT --- */
+.AutoComanda-text {
+  font-size: 25px;
+  text-align: center;
+  line-height: 1.4;
+  color:#b20101;
+  margin-bottom: 10px;
+  font-family: 'Inter';
+}
+.AutoComanda-text2 {
+  font-size: 20px;
+  text-align: center;
+  font-weight: 500;
+  line-height: 1.6;
+  color:#b90000;
+  margin-bottom: 12px;
+  font-family: 'Inter';
+
+}
+
+/* --- BOX CU PAȘI --- */
+.AutoComanda-box {
+  margin-top: 25px;
+  background-color: #fff4f4;
+  padding: 18px;
+  border-radius: 10px;
+  border: 2px solid #ff416c;
+}
+
+.AutoComanda-box h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #ff416c;
+  margin-bottom: 12px;
+}
+
+/* --- PAȘI --- */
+.AutoComanda-steps {
+  padding-left: 20px;
+}
+
+.AutoComanda-steps li {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ICONIȚE PAȘI */
+.step-icon {
+  font-size: 20px;
+  color: #ff416c;
+}
+
+/* --- BUTON --- */
+.AutoComanda-button {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 22px;
+  background-color: #ff416c;
+  color: #fff;
+  font-weight: 600;
+  font-size: 16px;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.AutoComanda-button:hover {
+  background-color: #ff4b2b;
+}

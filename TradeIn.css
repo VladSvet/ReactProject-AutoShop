@@ -1,0 +1,177 @@
+/* --- LAYOUT GENERAL ÎN DOUĂ COLOANE --- */
+.tradein-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 25px;
+  margin: 20px auto;
+  width: 95%;
+  max-width: 1300px; /* REDUS */
+}
+
+/* --- COLUMNA STÂNGĂ --- */
+.tradein-container {
+  flex: 1;
+  padding: 15px;
+  background-color: #f9fafc;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08); /* REDUS */
+}
+
+.tradein-title {
+  font-size: 30px; /* REDUS */
+  font-weight: bolder;
+  color: #e41d1d;
+  margin-bottom: 10px;
+}
+
+.tradein-text {
+  font-size: 16px; /* REDUS */
+  font-weight: bolder;
+  line-height: 1.5;
+  color: #333;
+}
+
+/* --- BOX Modalități --- */
+.tradein-box {
+  background-color: #fff4f4;
+  border: 2px solid #ff416c;
+  border-radius: 8px;
+  padding: 20px; /* REDUS */
+  margin-top: 20px;
+  text-align: left;
+}
+
+.tradein-box h2 {
+  font-size: 20px; /* REDUS */
+  color: #ff416c;
+  margin-bottom: 10px;
+}
+
+.tradein-box ul {
+  list-style-type: decimal;
+  padding-left: 18px;
+  margin-bottom: 10px;
+}
+
+.tradein-box p {
+  font-size: 14px; /* REDUS */
+  line-height: 1.4;
+  color: #333;
+}
+
+/* Linie separatoare */
+.tradein-separator {
+  width: 70%;
+  height: 2px;
+  background-color: #ff416c;
+  margin: 25px auto;
+  border-radius: 2px;
+}
+
+/* --- SECȚIUNEA PAȘI --- */
+.tradein-steps {
+  margin: 0 auto 30px;
+  padding: 15px;
+  background-color: #fff9f0;
+  border: 2px solid #ffb347;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.tradein-steps h2 {
+  font-size: 20px; /* REDUS */
+  color: #ff416c;
+  margin-bottom: 10px;
+}
+
+.tradein-steps ol {
+  padding-left: 15px;
+  font-size: 15px; /* REDUS */
+  line-height: 1.5;
+  margin-top: 5px;
+}
+
+.tradein-steps ol li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+/* Icon pentru pași */
+.step-icon {
+  font-size: 18px; /* REDUS */
+  color: #ff416c;
+}
+
+/* --- BUTON --- */
+.tradein-button {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 22px; /* REDUS */
+  background-color: #ff416c;
+  color: #fff;
+  font-weight: 600;
+  font-size: 15px; /* REDUS */
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.tradein-button:hover {
+  background-color: #ff4b2b;
+}
+
+/* ---------------------------------------------------- */
+/* -----------   COLUMNA DREAPTĂ – SCHEMA   ----------- */
+/* ---------------------------------------------------- */
+
+.tradein-scheme {
+  width: 320px;  /* REDUS DE LA 420px */
+  background: #151515;
+  color: white;
+  padding: 18px; /* REDUS */
+  border-radius: 12px;
+  position: sticky;
+  top: 15px;
+  height: fit-content;
+  text-align: center;
+}
+
+.tradein-scheme h2 {
+  font-size: 18px; /* REDUS */
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #ff3b3b;
+}
+
+/* numerotarea 01// 02// */
+.scheme-step-number {
+  font-size: 26px; /* REDUS */
+  color: #ff3b3b;
+  font-weight: bold;
+  margin-bottom: 3px;
+}
+
+/* imaginile */
+.tradein-scheme img {
+  width: 155px; /* REDUS */
+  margin: 8px auto;
+  display: block;
+}
+
+/* liniile punctate */
+.dotted-line {
+  border-top: 2px dashed #ff3b3b;
+  width: 90%; /* REDUS */
+  margin: 20px auto;
+}
+
+/* text mic din schema */
+.tradein-scheme small {
+  font-size: 15px; /* REDUS */
+  opacity: 0.8;
+}

@@ -1,0 +1,112 @@
+.credit-wrapper {
+  width: 95%;
+  max-width: 1300px;
+  margin: 40px auto;
+  color: #222;
+}
+
+/* TITLU PRINCIPAL */
+.credit-main-title {
+  text-align: center;
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.credit-main-subtitle {
+  text-align: center;
+  font-size: 20px;
+  color: #cc2a2a;
+  margin-bottom: 40px;
+}
+
+/* CARDURI */
+.credit-block,
+.leasing-block {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+  margin-bottom: 40px;
+}
+
+.section-main-title {
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+/* LAYOUT 2 COL */
+.credit-content {
+  display: flex;
+  gap: 25px;
+  justify-content: space-between;
+}
+
+.credit-left,
+.credit-right {
+  flex: 1;
+  background: #f7f7f7;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.section-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+}
+
+/* PARTENERI */
+.partners-title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+.partners-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.partner-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+}
+
+.partner-card img {
+  max-width: 140px;
+  margin-bottom: 15px;
+}
+.partner-card img:hover {
+  transform: scale(1.12);
+}
+
+.partner-card h4 {
+  margin-bottom: 8px;
+}
+
+.partner-card a {
+  color: #0077cc;
+  font-weight: 500;
+}
+
+@media (max-width: 900px) {
+  .credit-content {
+    flex-direction: column;
+  }
+
+  .partners-grid {
+    grid-template-columns: 1fr;
+  }
+}
